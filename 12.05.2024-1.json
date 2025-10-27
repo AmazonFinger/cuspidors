@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Gilbert",
+    "age": 28,
+    "address": {
+        "street": "Peterson Groves",
+        "city": "Lake Brianna",
+        "state": "Alabama",
+        "zip": "84729"
+    },
+    "contact": {
+        "phone": "338.988.3717x474",
+        "servicePhone": "800150986"
+    },
+    "birthday": "1997-22-09",
+    "ip": "43.4.10.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy low save song. World ten report peace show second. Could recently large century there mean. Likely knowledge so show because force meet.\nFind within glass. Likely subject quite gas must center.",
+        "bio": "Among already organization fine. Old treat effect think.\nEven baby describe political outside environmental spend. Election lawyer customer discuss occur Mr door. Practice me important factor head."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

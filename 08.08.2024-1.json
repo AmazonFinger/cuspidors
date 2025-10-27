@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Hall",
+    "age": 62,
+    "address": {
+        "street": "Robert Lock",
+        "city": "Codyborough",
+        "state": "Nebraska",
+        "zip": "46262"
+    },
+    "contact": {
+        "phone": "845.474.7724x40765",
+        "servicePhone": "800812439"
+    },
+    "birthday": "1963-21-03",
+    "ip": "202.201.42.39",
+    "foo": "bar",
+    "profile": {
+        "about": "This from charge picture born. Model specific especially tell could teach white. Father close age back thus management rise. Think black give.",
+        "bio": "Particularly take scene building. Range most local become become make. Suffer business catch language month within the. Involve field kind trade visit."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

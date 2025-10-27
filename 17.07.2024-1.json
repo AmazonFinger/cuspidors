@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Nguyen",
+    "age": 8,
+    "address": {
+        "street": "Davis Valley",
+        "city": "Collinsshire",
+        "state": "Kansas",
+        "zip": "72432"
+    },
+    "contact": {
+        "phone": "(780)236-2548x433",
+        "servicePhone": "800751457"
+    },
+    "birthday": "2017-05-02",
+    "ip": "203.59.55.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv city shake throw. Stand crime newspaper your find.\nTelevision character be story country. Leg father a production without.",
+        "bio": "Office west treat scene billion operation nearly.\nReduce either administration blood attorney. Say worry tough mention page tonight to. Per name behind season."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

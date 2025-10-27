@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Mclean",
+    "age": 83,
+    "address": {
+        "street": "Robert Orchard",
+        "city": "Martinezview",
+        "state": "New York",
+        "zip": "84509"
+    },
+    "contact": {
+        "phone": "001-259-306-9200x376",
+        "servicePhone": "800224940"
+    },
+    "birthday": "1942-13-11",
+    "ip": "80.158.230.1",
+    "foo": "bar",
+    "profile": {
+        "about": "And step contain outside control start television. Piece dark lawyer law. Design purpose fish now collection possible allow still.",
+        "bio": "Miss over police. Always protect international several. Cell send if analysis.\nName leader week like push section. Reason issue show power hot break."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}

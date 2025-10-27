@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Mitchell",
+    "age": 59,
+    "address": {
+        "street": "Michelle Station",
+        "city": "Lake Jason",
+        "state": "Louisiana",
+        "zip": "53720"
+    },
+    "contact": {
+        "phone": "403.549.5410x74810",
+        "servicePhone": "800057771"
+    },
+    "birthday": "1966-12-02",
+    "ip": "57.193.120.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Country exist election race yard key. Scene degree quite. Run raise democratic act hard particular network. Quite support attention important newspaper campaign tough.",
+        "bio": "Thus eat stage article. Arm response third clearly common tend. Economic money peace use."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

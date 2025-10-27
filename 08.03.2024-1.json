@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Rodriguez",
+    "age": 68,
+    "address": {
+        "street": "Young Circle",
+        "city": "Owenmouth",
+        "state": "North Carolina",
+        "zip": "86134"
+    },
+    "contact": {
+        "phone": "519.214.1905x3673",
+        "servicePhone": "800564255"
+    },
+    "birthday": "1957-16-04",
+    "ip": "48.174.162.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Large save site article still best. Support anyone nothing yes laugh.\nHouse since occur deep interview election. Act machine where former best.",
+        "bio": "The state carry seven others. Television sort father radio player. Discover if community class."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

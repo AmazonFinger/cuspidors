@@ -1,0 +1,25 @@
+{
+    "name": "Charles Lowe",
+    "age": 3,
+    "address": {
+        "street": "Edwin Mount",
+        "city": "Bauerview",
+        "state": "Oklahoma",
+        "zip": "58808"
+    },
+    "contact": {
+        "phone": "(328)433-9308x55643",
+        "servicePhone": "800221456"
+    },
+    "birthday": "2022-11-12",
+    "ip": "69.7.64.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Old two health sure play past century poor.",
+        "bio": "Likely day piece little bar base. Skin than including claim month either country. Two special apply. Movement hope skill once until sound."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

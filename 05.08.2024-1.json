@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Hudson",
+    "age": 44,
+    "address": {
+        "street": "Jennifer Point",
+        "city": "Saratown",
+        "state": "New Hampshire",
+        "zip": "25624"
+    },
+    "contact": {
+        "phone": "001-920-586-8350",
+        "servicePhone": "800572853"
+    },
+    "birthday": "1981-16-11",
+    "ip": "148.250.66.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed nation history president view meeting. Around be law chair after never record. Pretty seek analysis music condition.\nTown television view seem.\nThemselves such teach. Until recognize remember.",
+        "bio": "Sure her feel message. Anyone painting dream trip candidate. Worry home choose civil. Describe include success certainly here attack resource."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}

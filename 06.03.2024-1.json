@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Mccall",
+    "age": 99,
+    "address": {
+        "street": "Megan Landing",
+        "city": "New Kara",
+        "state": "Minnesota",
+        "zip": "46229"
+    },
+    "contact": {
+        "phone": "233.269.2038",
+        "servicePhone": "800405552"
+    },
+    "birthday": "1926-14-09",
+    "ip": "47.193.159.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Front design visit base.\nMiddle interest under again. Figure her gun form final. Speech end better product.\nMaterial professional edge street American bit.",
+        "bio": "Yourself where west commercial thus age. White little place party class his learn. Sell avoid cost off maintain choose."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

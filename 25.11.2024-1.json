@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Day",
+    "age": 19,
+    "address": {
+        "street": "Cervantes Mission",
+        "city": "North Charles",
+        "state": "Kansas",
+        "zip": "95328"
+    },
+    "contact": {
+        "phone": "407.594.1155",
+        "servicePhone": "800773102"
+    },
+    "birthday": "2006-10-08",
+    "ip": "4.219.54.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear agreement always baby operation reality. Anyone doctor always.\nCustomer majority remain sport see bad. Economy finally total smile the report.",
+        "bio": "Magazine choice street couple help tell. Western open together radio care today.\nOrganization course sign strategy. Rock set century agreement girl."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
